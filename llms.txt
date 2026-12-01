@@ -1,0 +1,28 @@
+# NativeGut Price & Value Guide
+
+> Independent price and value guide to NativeGut, a dog digestive supplement, with per-jar and per-scoop costs; affiliate-funded and not the brand. Facts checked 1 December 2026.
+
+## Key facts
+- 30 scoops per jar; per-scoop costs range from about $1.30 (6-pack) to $2.63 (single jar with shipping).
+- No allergen statement online.
+- Sold via the brand's website.
+- Refund window: 60 days; return postage paid by the buyer.
+- No clinical trial of the finished product was found to weigh against the cost.
+- Prices per order page: 1 Jar ($78.99 with shipping) $69/bottle, total $69 ($9.99 shipping included in the figure), 6 Jars ($234 total) $39/bottle, total $234 (Free shipping; 2 ebooks), 3 Jars ($177 total) $59/bottle, total $177 (Free shipping; 1 ebook)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://native-gut-usa.vercel.app/): overview and product information
+- [Benefits](https://native-gut-usa.vercel.app/#benefits)
+- [How It Works](https://native-gut-usa.vercel.app/#how-it-works)
+- [Ingredients](https://native-gut-usa.vercel.app/#ingredients)
+- [Pricing](https://native-gut-usa.vercel.app/#pricing)
+- [FAQ](https://native-gut-usa.vercel.app/#faqs)
+- [Sources](https://native-gut-usa.vercel.app/#sources): educational resources
+- [Privacy Policy](https://native-gut-usa.vercel.app/privacy-policy/)
+- [Terms of Use](https://native-gut-usa.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://native-gut-usa.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://native-gut-usa.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://native-gut-usa.vercel.app/shipping-policy/)
+- [Refund Policy](https://native-gut-usa.vercel.app/refund-policy/)
